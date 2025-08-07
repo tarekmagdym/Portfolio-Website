@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="icon" type="image/png" href="Portfolio.hu_full_logo.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top" id="nav">
+            <a class="navbar-brand port" id="home"><em>My Portfolio</em></a>
+            <button class="navbar-toggler hidden" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon "></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a onclick="setActive(this)"  class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a onclick="setActive(this)" class="nav-link" href="#about">About </a>
+                    </li>
+                    <li class="nav-item">
+                        <a onclick="setActive(this)" class="nav-link" href="#education">education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a onclick="setActive(this)" class="nav-link" href="#skills">Skills</a>
+                    </li>               
+                    <li class="nav-item">
+                        <a onclick="setActive(this)" class="nav-link" href="#services">services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a onclick="setActive(this)" class="nav-link" href="#projects">Projects</a>
+                    </li>    
+                 
+
+                </ul>
+                
+                <button id="link" class="follow-me-btn">  <i class="fa-solid fa-user-plus"></i> Follow Me</button>
+            </div>
+    </nav>
+
+    <header class="head">
+
+            <div class="cont m-5">
+
+                <div class="exp">
+                    <img src="5.jpeg" alt="photo" >
+                    <div class="stats-container">
+                        <div class="stat">
+                            <h2>2+</h2>
+                            <p>Years of Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h2>20+</h2>
+                            <p>Completed Projects</p>
+                        </div>
+                        <div class="stat">
+                            <h2>80+</h2>
+                            <p>Satisfied Clients</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about">
+
+                    <h1>Hi, I'm Tarek Magdy</h1>
+                    <h1>And I'm <span class="skills"></span></h1>
+                    <p class="no">I'm engineer Tarek, a front-end web developer passionate about building responsive and dynamic user experiences.
+                        I specialize in HTML, CSS, JavaScript, and React, creating seamless and efficient web solutions.
+                        Always eager to learn and innovate, I focus on performance, accessibility, and design.
+                    </p>
+
+
+                    <div class="detali">
+                        <div class="education-card">
+
+                            <i class="fas fa-code icon fass"></i>
+                            <h3>frontend</h3>
+                            <p>Creating modern, responsive, and user-friendly web interfaces using the latest front-end framworks.</p>
+
+                        </div>
+                        <div class="education-card">
+                            <i class="fas fa-cogs icon fass"></i>
+                            <h3>software engineering</h3>
+                            <p>Developing efficient, scalable solutions with clean code and optimized performance to solve real-world problems.</p>
+
+                        </div>
+                        <div class="education-card">
+                            <i class="fas fa-microchip icon fass"></i>
+                            <h3>embedded systems</h3>
+                            <p>I develop embedded systems using Arduino and Raspberry Pi, creating efficient and automated solutions for real-world applications.</p>
+                        </div>
+                        
+                    </div>
+                
+                    <div class="botton">
+
+                        <div class="bot">
+                            <button id="bot-1" class="bot-1"> <i class="fas fa-eye"></i> View CV</button>
+                            <button id="bot-7" class="bot-2"><i class="ri-contacts-line"></i> Contact Me</button>
+                        </div>
+                        
+
+                        <div class="icon">
+                            <a href="https://www.linkedin.com/in/tarek-magdy-82365a294/"><i class='bx bxl-linkedin' ></i></a>
+                            <a href="https://github.com/tarekmagdym"><i class="fab fa-github github-icon"></i></a>
+                            <a href="https://www.facebook.com/share/15oRcT4ZLs/"><i class='bx bxl-facebook'></i></a> 
+                            <a href="https://www.instagram.com/tarek_tekko?igsh=MXNhNWdrMnV6dzFibA=="><i class='bx bxl-instagram' ></i></a>
+                        </div>
+                    </div>  
+                </div>
+            </div>
+    </header>
+
+    <br><br><hr class="sep">
+
+    
+    <section id="about" class="about-section py-4">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8 text-center">
+                    <div class="section-header mb-5">
+                       
+                        <h2 class="section-title">About <span class="c-about highlight">Me</span></h2>
+                        <div class="title-underline"></div>
+                    </div>
+
+                 </div>
+
+            </div>
+          
+          <div class="row">
+
+            <div class="col-lg-5">
+
+                 <div class="about-image-container">
+
+                     <div class="about-image">
+                         <img src="1.jpg" alt="Tarek Magdy">
+                    </div>
+
+                    <div class="experience-badge">
+                         <span class="years">2+</span>
+                         <span class="text">Years<br>Experience</span>
+                    </div>
+
+                 </div>
+              
+            </div>
+            
+            <div class="col-lg-7">
+              <div class="about-content">
+                <h3 class="about-greeting">Hello, I'm Tarek</h3>
+                
+                <div class="about-description">
+                  <p class="lead mb-4">
+                    I am a <span class="highlight">Computer Engineer</span> specializing in React frontend development,creating intuitive, high-performance, and scalable web applications.
+                  </p>
+                  
+                  <p class="mb-4">
+                    With expertise in <span class="highlight">HTML</span>, <span class="highlight">CSS</span>, <span class="highlight">TypeScript</span>, and <span class="highlight">JavaScript</span>, as well as frameworks like <span class="highlight">Tailwind</span> CSS and <span class="highlight">Bootstrap</span>, I specialize in building modern, responsive user interfaces that enhance user engagement.</p>
+                  <p class="mb-4">
+                    In addition to frontend development, I have experience in API integration, optimizing application performance, and following best coding practices to ensure maintainable and efficient React projects. I am always eager to learn new technologies and tackle complex challenges.</p>
+                  
+                  <p>
+                    I thrive on collaboration and innovation, constantly seeking opportunities to build impactful digital solutions that elevate user experiences.</p>
+                </div>
+                
+                <div class="about-cta mt-4">
+                    <button id="bot-5" class="bot-1"><i class="fas fa-eye"></i> see projects</button>
+                    <button id="bot-8" class="bot-2"><i class="ri-contacts-line"></i> contact me</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <br><br><hr class="sep">
+
+
+    <section id="education" class="about-section py-4">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8 text-center">
+                    <div class="section-header mb-5">
+                       
+                        <h2 class="section-title">Education</h2>
+                        <div class="title-underline"></div>
+                    </div>
+
+                 </div>
+
+            </div>
+          
+          <div class="row justify-content-center">
+
+            <div class="detali justify-content-center">
+                <div class="education-card">
+
+                        <div class="edu">
+                            <h3>Frontend Development</h3>
+                            <p>2023 - 2027 (May University)</p>
+                            <p>Creating modern, responsive, and user-friendly web interfaces using the latest front-end frameworks.</p>
+                        </div>
+
+                </div>
+                <div class="education-card">
+
+                    <div class="edu">
+                        <h3>Software Engineering</h3>
+                        <p>2023 - 2027 (May University)</p>
+                        <p>Developing efficient, scalable solutions with clean code and optimized performance.</p>
+                    </div>
+
+                </div>
+                <div class="education-card">
+                    <div class="edu">
+                        <h3>Embedded Systems</h3>
+                        <p>2023 - 2027 ( May University)</p>
+                        <p>Developing embedded systems using Arduino and Raspberry Pi for automation.</p>
+                    </div>
+                </div>
+            
+            </div>
+                <button id="bot-3" class="bot-3 justify-content-center">⬇️ Download My Resume</button>
+              </div>
+            </div>
+      </section>
+
+      <br><br><hr class="sep">
+
+      <section id="skills" class="about-section py-4">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8 text-center">
+                    <div class="section-header mb-5">
+                       
+                        <h2 class="section-title">My<span class="c-about highlight">Skills</span></h2>
+                        <div class="title-underline"></div>
+                    </div>
+
+                 </div>
+
+            </div>
+          
+          <div class="row justify-content-center">
+
+                <div class="detali justify-content-center">
+                    
+                    <div class="skills-container mt-4">
+                        <div class="skill">
+                            <div class="ski">
+                                <img src=" https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                            </div>
+                           <div class="icon-span">
+                            <span>HTML - 5</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%" data-percentage="90"></div>
+                            </div>
+                           </div>
+                        </div>
+                        <div class="skill">
+                            <div class="ski">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                            </div>
+                            <div class="icon-span">
+                                <span>CSS - 3</span>
+                                <div class="progress">
+                                <div class="progress-bar" style="width: 85%" data-percentage="85"></div>
+                            </div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="ski">
+
+                                <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="TypeScript" width="45">
+
+                            </div>
+                            <div class="icon-span">
+                                <span>TypeScript</span>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 90%" data-percentage="90"></div>
+                                </div>
+                            </div>
+                            
+                        </div>
+
+                        <div class="skill">
+                            <div class="ski">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="Sass Logo" width="50">
+                            </div>
+                            <div class="icon-span">
+                                <span>Sass</span>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 80%" data-percentage="80"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="ski">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"alt="Bootstrap">
+                            </div>
+                            <div class="icon-span">
+                                <span>Bootstrap</span>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 85%" data-percentage="85"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="ski">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS Logo" width="50">
+                            </div>
+                            <div class="icon-span">
+                                <span>Tailwind</span>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 85%" data-percentage="85"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="ski">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                            </div>
+                            <div class="icon-span"> 
+                                <span>JavaScript</span>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 80%" data-percentage="80"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="ski">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Angular_full_color_logo.svg" alt="Angular">
+                            </div>
+                            <div class="icon-span">
+                                <span>Angular</span>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width: 80%" data-percentage="80"></div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                       
+                    </div>
+              </div>
+            </div>
+      </section>
+
+      <br><br><hr class="sep">
+
+
+      <section id="services" class="about-section py-4">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8 text-center">
+                    <div class="section-header mb-5">
+                       
+                        <h2 class="section-title">My<span class="c-about highlight">Services</span></h2>
+                        <div class="title-underline"></div>
+                    </div>
+
+                 </div>
+
+            </div>
+          
+
+            <div class="detalii justify-content-center">
+                <div class="card">
+
+                    <i class="fas fa-code icon fass"></i><br>
+                    <h3>web development</h3><br>
+                    <p>Creating modern, responsive, and user-friendly web interfaces using the latest front-end framworks.</p>
+                    <button id="bot-9" style="width: 100%;" class="bot-3 justify-content-center"><i class="ri-contacts-line"></i> <b>Contact Me</b></button>
+
+
+                </div>
+                <div class="card">
+                    <i class="fas fa-cogs icon fass"></i><br>
+                    <h3>software engineering</h3><br>
+                    <p>Developing efficient, scalable solutions with clean code and optimized performance to solve real-world problems.</p>
+                    <button id="bot-10" style="width: 100%;" class="bot-3 justify-content-center"><i class="ri-contacts-line"></i> <b>Contact Me</b></button>
+
+
+                </div>
+                <div class="card">
+                    <i class="fas fa-microchip icon fass"></i><br>
+                    <h3>embedded systems</h3><br>
+                    <p>I develop embedded systems using Arduino and Raspberry Pi, creating efficient and automated solutions for real-world applications.</p>
+                    <button id="bot-11" style="width: 100%;" class="bot-3 justify-content-center"><i class="ri-contacts-line"></i> <b>Contact Me</b></button>
+                </div>
+                
+            </div>
+
+            
+            
+          </div>
+      </section>
+      <br><br><hr class="sep">
+
+
+      <section id="projects" class="about-section py-4">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8 text-center">
+                    <div class="section-header mb-5">
+                       
+                        <h2 class="section-title">My<span class="c-about highlight">Projects</span></h2>
+                        <div class="title-underline"></div>
+                    </div>
+
+                 </div>
+
+            </div>
+          
+          <div class="row justify-content-center">
+
+            <div class="detalis justify-content-center">
+
+                <div class="card" style="width: 20rem;">
+                    <img src="1.jpg" class="card-img-top">
+                    <div class="card-body">
+                      <h1 class="card-title"> Realme C55 </h1>
+                      <p>this is my fav phone this is my fav phone this is my fav phone this is my fav phone</p>
+                      <div class="btn btn-outline-primary">  <i class="fab fa-github"></i> View on GitHub
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="card" style="width: 20rem;">
+                    <img src="1.jpg" class="card-img-top">
+                    <div class="card-body">
+                      <h1 class="card-title"> Realme C55 </h1>
+                      <p>this is my fav phone this is my fav phone this is my fav phone this is my fav phone</p>
+                      <div class="btn btn-outline-primary">  <i class="fab fa-github"></i> View on GitHub
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card" style="width: 20rem;">
+                    <img src="1.jpg" class="card-img-top">
+                    <div class="card-body">
+                      <h1 class="card-title"> Realme C55 </h1>
+                      <p>this is my fav phone this is my fav phone this is my fav phone this is my fav phone</p>
+                      <div class="btn btn-outline-primary">  <i class="fab fa-github"></i> View on GitHub
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+                <button id="bot-6" class="bot-3 justify-content-center"><i class="fab fa-github"></i> View My Account On GitHub</button>
+
+            </div>
+      </section>
+      <br><br><hr class="sep">
+
+
+    <section id="contact" class="py-3 bg-light">
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-8 text-center">
+                    <div class="section-header mb-3">
+                       
+                    <h2 class="section-title">Contact <span class="c-about highlight">Me</span></h2>                    </h2>
+                        <div class="title-underline"></div>
+                    </div>
+
+                 </div>
+            </div>
+
+            <div class="row justify-content-center">
+
+                
+                    <div class="parent">
+                        
+                        <div class="box chid-1">
+
+                                <div class="m-2">
+                                    <h2 class="section-title">Contact <span class="c-about highlight">Me</span></h2>
+                                    <div class="title-underline"></div>
+                                </div>
+                            <form class="w-100" action="https://formspree.io/f/xzzeoqaj" method="post">
+                                <div class="m-2">
+                                    <input type="text" class="w-100" id="name" placeholder="Name:" name="name" required>
+                                </div>
+        
+                                <div class="m-2">
+                                    <input type="email" class="w-100" id="email" placeholder="Email:" name="email" required>
+                                </div>
+        
+                                <div class="m-2">
+                                    <input type="tel" class="w-100" id="phone" placeholder="Number:" name="number" required>
+                                </div>
+        
+                                <div class="m-2">
+                                    <input type="text" class="w-100" id="subject" placeholder="Message subject:" name="Message subject" required>
+                                </div>
+        
+                                <div class="m-2">
+                                    <textarea class="w-100" id="message" rows="4" placeholder="Write your message here..." name="message" required></textarea>
+                                </div>
+        
+                                <div class="text-center">
+                                    <button type="submit" id="send_f" onclick="send()" class="bot-3 justify-content-center w-100" style="font-size: 1.1rem;"><b>Send</b></button>
+                                </div>
+                                </form>
+                        </div>
+
+                        <div class="box chid-2">
+                            
+                            <div>
+                                <h1>Hello, Friend!</h1>
+                                <p>Register with your personal details to contact me.</p>
+                                <p>Let's get started! Together, we’ll create something amazing!🚀✨</p>
+                            </div>
+                        </div>
+        
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <br><br><hr class="sep">
+
+      <footer class="text-center py-4 bg-light">
+        <p>&copy; 2025 Tarek Magdy | Follow me on social media</p>
+        <div class="icon justify-content-center" style="font-size: medium;">
+            <a href="https://www.linkedin.com/in/tarek-magdy-82365a294/"><i class='bx bxl-linkedin' ></i></a>
+            <a href="https://github.com/tarekmagdym"><i class="fab fa-github github-icon"></i></a>
+            <a href="https://www.facebook.com/share/15oRcT4ZLs/"><i class='bx bxl-facebook'></i></a> 
+            <a href="https://www.instagram.com/tarek_tekko?igsh=MXNhNWdrMnV6dzFibA=="><i class='bx bxl-instagram' ></i></a>
+        </div>
+    </footer> 
+
+    
+    
+    <button id="arro" class="arrow"><i class="bx bx-up-arrow-alt"></i></button> 
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="index.js"></script>
+
+</body>
+</html>

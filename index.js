@@ -1,3 +1,22 @@
+let links = document.querySelectorAll('.navbar-nav a');
+links.forEach(link => {
+    link.addEventListener('click', function() {
+        links.forEach(l => l.classList.remove('active')); 
+        this.classList.add('active'); 
+    });
+});
+
+let special = document.getElementById('special');
+special.onclick = function(){
+    this.scroll({
+
+        top: 0,
+        left:0,
+        behavior:"smooth"
+
+    })
+}
+
 var typed = new Typed(".skills", {
     strings: [ "Software Developer" , "Front-end Developer", "UI/UX Developer" , "Web Designer"],
     typeSpeed: 80,
@@ -6,6 +25,22 @@ var typed = new Typed(".skills", {
     loop: true
 });
 
+let pro1 = document.getElementById('Project-1');
+pro1.onclick = function(){
+    location.assign('https://interior-design-rouge.vercel.app/')
+}
+let pro2 = document.getElementById('Project-2');
+pro2.onclick = function(){
+    location.assign('https://traveling-page-beta.vercel.app/')
+}
+let pro3 = document.getElementById('Project-3');
+pro3.onclick = function(){
+    location.assign('https://resturant-page-two.vercel.app/')
+}
+let pro4 = document.getElementById('Project-4');
+pro4.onclick = function(){
+    location.assign('https://movie-app-three-omega-43.vercel.app/')
+}
 
 let btn = document.getElementById('bot-1');
 

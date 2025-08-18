@@ -61,6 +61,9 @@ body{
     text-transform: capitalize;
     transition: 0.8s;
 }
+.active{
+    color: #144dff !important;
+}
 .nav-link:hover {
     color: #007bff !important;
 }
@@ -215,6 +218,7 @@ body{
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ,scale 0.3s ease-in-out;
+    cursor: pointer;
 }
 .education-card p {
    color: #666;
@@ -561,14 +565,13 @@ body{
 .skills-container{
   display: grid;
   place-items: center;
-  grid-template-columns: repeat(2,auto);
+  grid-template-columns: repeat(3,auto);
   gap: 50px 150px;
-  margin: 10px auto;
 }
 .skill{
   display: flex;
   align-items: center;
-  width: 400px;
+  width: 320px;
   gap: 15px;
 }
 .ski{

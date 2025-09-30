@@ -18,7 +18,7 @@ special.onclick = function(){
 }
 
 var typed = new Typed(".skills", {
-    strings: [ "Software Developer" , "Front-end Developer", "UI/UX Developer" , "Web Designer"],
+    strings: [ "Software Developer","Software Engineer" , "Front-end Developer", "UI/UX Developer" , "Web Developer"],
     typeSpeed: 80,
     backSpeed: 80,
     backDelay: 1200,
